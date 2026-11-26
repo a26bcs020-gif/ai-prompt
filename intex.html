@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Prompt Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">✦</div>
+
+            <h1>AI Prompt Generator</h1>
+
+            <p>
+                Create smart, clear and effective AI prompts easily.
+                Designed especially for college students.
+            </p>
+        </header>
+
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <!-- Prompt Input Section -->
+            <section class="input-section">
+
+                <h2>Create Your Prompt</h2>
+
+                <p class="section-description">
+                    Enter your details below to generate a professional AI prompt.
+                </p>
+
+
+                <!-- Role -->
+                <div class="form-group">
+
+                    <label for="role">1. Role</label>
+
+                    <input
+                        type="text"
+                        id="role"
+                        placeholder="Example: Act as a Python teacher"
+                    >
+
+                    <small>Who should the AI act as?</small>
+
+                </div>
+
+
+                <!-- Task -->
+                <div class="form-group">
+
+                    <label for="task">2. Task</label>
+
+                    <textarea
+                        id="task"
+                        rows="3"
+                        placeholder="Example: Explain Python programming"
+                    ></textarea>
+
+                    <small>What do you want the AI to do?</small>
+
+                </div>
+
+
+                <!-- Context -->
+                <div class="form-group">
+
+                    <label for="context">3. Context</label>
+
+                    <textarea
+                        id="context"
+                        rows="3"
+                        placeholder="Example: I am a first-year college student"
+                    ></textarea>
+
+                    <small>Provide background information.</small>
+
+                </div>
+
+
+                <!-- Constraints -->
+                <div class="form-group">
+
+                    <label for="constraints">4. Constraints</label>
+
+                    <textarea
+                        id="constraints"
+                        rows="3"
+                        placeholder="Example: Use simple English and examples"
+                    ></textarea>
+
+                    <small>Set rules or limitations for the AI.</small>
+
+                </div>
+
+
+                <!-- Output Format -->
+                <div class="form-group">
+
+                    <label for="format">5. Output Format</label>
+
+                    <select id="format">
+
+                        <option value="">Select Output Format</option>
+
+                        <option value="Step-by-step explanation">
+                            Step-by-step Explanation
+                        </option>
+
+                        <option value="Bullet points">
+                            Bullet Points
+                        </option>
+
+                        <option value="Detailed paragraph">
+                            Detailed Paragraph
+                        </option>
+
+                        <option value="Table format">
+                            Table Format
+                        </option>
+
+                        <option value="HTML, CSS and JavaScript code">
+                            Source Code
+                        </option>
+
+                        <option value="Presentation format">
+                            Presentation
+                        </option>
+
+                        <option value="Short summary">
+                            Summary
+                        </option>
+
+                    </select>
+
+                    <small>Choose how you want the AI response.</small>
+
+                </div>
+
+
+                <!-- Generate Button -->
+                <button id="generateBtn" class="generate-btn">
+                    ✨ Generate Prompt
+                </button>
+
+            </section>
+
+
+            <!-- Output Section -->
+            <section class="output-section">
+
+                <div class="output-header">
+
+                    <h2>Generated Prompt</h2>
+
+                    <span id="status">Ready</span>
+
+                </div>
+
+                <textarea
+                    id="output"
+                    rows="12"
+                    placeholder="Your generated prompt will appear here..."
+                    readonly
+                ></textarea>
+
+
+                <!-- Output Buttons -->
+                <div class="button-group">
+
+                    <button id="copyBtn" class="copy-btn">
+                        📋 Copy Prompt
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        🗑 Clear All
+                    </button>
+
+                </div>
+
+                <p id="message"></p>
+
+
+                <!-- Sample Prompt -->
+                <div class="sample-section">
+
+                    <h3>💡 Sample Prompt for Reference</h3>
+
+                    <div class="sample-box">
+
+                        <p>
+                            <strong>Role:</strong>
+                            Act as a professional web developer.
+                        </p>
+
+                        <p>
+                            <strong>Task:</strong>
+                            Create a student management system.
+                        </p>
+
+                        <p>
+                            <strong>Context:</strong>
+                            This project is for a college assignment.
+                        </p>
+
+                        <p>
+                            <strong>Constraints:</strong>
+                            Use simple HTML, CSS and JavaScript.
+                        </p>
+
+                        <p>
+                            <strong>Output Format:</strong>
+                            Step-by-step explanation with source code.
+                        </p>
+
+                    </div>
+
+                    <button id="sampleBtn" class="sample-btn">
+                        Use Sample Prompt
+                    </button>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                © 2026 AI Prompt Generator |
+                Designed for College Students
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

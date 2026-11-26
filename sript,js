@@ -1,0 +1,221 @@
+
+// Get HTML Elements
+
+const role = document.getElementById("role");
+
+const task = document.getElementById("task");
+
+const context = document.getElementById("context");
+
+const constraints = document.getElementById("constraints");
+
+const format = document.getElementById("format");
+
+const output = document.getElementById("output");
+
+const generateBtn = document.getElementById("generateBtn");
+
+const copyBtn = document.getElementById("copyBtn");
+
+const clearBtn = document.getElementById("clearBtn");
+
+const sampleBtn = document.getElementById("sampleBtn");
+
+const message = document.getElementById("message");
+
+const status = document.getElementById("status");
+
+
+// 1. Generate Prompt Function
+
+generateBtn.addEventListener("click", function () {
+
+    // Get input values
+
+    let roleValue = role.value.trim();
+
+    let taskValue = task.value.trim();
+
+    let contextValue = context.value.trim();
+
+    let constraintsValue = constraints.value.trim();
+
+    let formatValue = format.value;
+
+
+    // Check required fields
+
+    if (roleValue === "" || taskValue === "") {
+
+        message.style.color = "red";
+
+        message.textContent =
+            "Please enter Role and Task!";
+
+        return;
+
+    }
+
+
+    // Create the prompt
+
+    let prompt = `Act as ${roleValue}.
+
+Your Task:
+${taskValue}
+
+Context:
+${contextValue || "No additional context provided."}
+
+Constraints:
+${constraintsValue || "No specific constraints provided."}
+
+Output Format:
+${formatValue || "Provide a clear and well-structured response."}
+
+Please provide an accurate, clear, and useful response.
+Explain the answer in a beginner-friendly manner where appropriate.`;
+
+
+    // Display generated prompt
+
+    output.value = prompt;
+
+
+    // Update status
+
+    status.textContent = "Generated";
+
+    message.style.color = "green";
+
+    message.textContent =
+        "Your prompt has been generated successfully!";
+
+});
+
+
+// 2. Copy Prompt Function
+
+copyBtn.addEventListener("click", async function () {
+
+    // Check output
+
+    if (output.value.trim() === "") {
+
+        message.style.color = "red";
+
+        message.textContent =
+            "Please generate a prompt first!";
+
+        return;
+
+    }
+
+
+    // Copy prompt to clipboard
+
+    try {
+
+        await navigator.clipboard.writeText(output.value);
+
+        message.style.color = "green";
+
+        message.textContent =
+            "Prompt copied successfully!";
+
+    }
+
+    catch (error) {
+
+        // Fallback method
+
+        output.focus();
+
+        output.select();
+
+        const copied = document.execCommand("copy");
+
+        message.style.color = copied ? "green" : "red";
+
+        message.textContent = copied
+            ? "Prompt copied successfully!"
+            : "Copy failed. Please copy manually.";
+
+    }
+
+});
+
+
+// 3. Clear All Function
+
+clearBtn.addEventListener("click", function () {
+
+    // Clear all input fields
+
+    role.value = "";
+
+    task.value = "";
+
+    context.value = "";
+
+    constraints.value = "";
+
+    format.value = "";
+
+
+    // Clear output
+
+    output.value = "";
+
+
+    // Reset status
+
+    status.textContent = "Ready";
+
+    message.style.color = "green";
+
+    message.textContent =
+        "All fields have been cleared!";
+
+});
+
+
+// 4. Sample Prompt Function
+
+sampleBtn.addEventListener("click", function () {
+
+    // Fill sample values
+
+    role.value =
+        "Act as a professional web developer";
+
+    task.value =
+        "Create a student management system";
+
+    context.value =
+        "This project is for a college assignment. It should help manage student details, marks and attendance.";
+
+    constraints.value =
+        "Use simple HTML, CSS and JavaScript. Make the design responsive and beginner-friendly.";
+
+    format.value =
+        "Step-by-step explanation";
+
+
+    // Show message
+
+    status.textContent = "Sample Loaded";
+
+    message.style.color = "green";
+
+    message.textContent =
+        "Sample prompt loaded! Click Generate Prompt.";
+
+    // Scroll to input section
+
+    role.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+});

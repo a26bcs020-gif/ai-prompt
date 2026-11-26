@@ -1,0 +1,315 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f3e8ff);
+    color: #252347;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #635bff, #a855f7);
+    color: white;
+    font-size: 32px;
+    border-radius: 16px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+    color: #30236c;
+}
+
+header p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Main Content */
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* Input and Output Sections */
+.input-section,
+.output-section {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.input-section h2,
+.output-section h2 {
+    font-size: 22px;
+    color: #30236c;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 9px;
+    color: #333;
+}
+
+/* Input Fields */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8d8e5;
+    border-radius: 9px;
+    background: #fafaff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #635bff;
+    box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.12);
+    background: white;
+}
+
+small {
+    display: block;
+    color: #888;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 13px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Generate Button */
+.generate-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #635bff, #9333ea);
+    color: white;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(99, 91, 255, 0.3);
+}
+
+/* Output Header */
+.output-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.output-header h2 {
+    margin-bottom: 0;
+}
+
+#status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #e8f7ed;
+    color: #168344;
+    font-size: 12px;
+}
+
+/* Output Textarea */
+#output {
+    min-height: 290px;
+    background: #f8f8ff;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Output Buttons */
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.copy-btn {
+    flex: 1;
+    background: #635bff;
+    color: white;
+}
+
+.copy-btn:hover {
+    background: #4b43df;
+}
+
+.clear-btn {
+    flex: 1;
+    background: #ffe8e8;
+    color: #d62828;
+}
+
+.clear-btn:hover {
+    background: #ffd4d4;
+}
+
+#message {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 12px;
+    min-height: 18px;
+}
+
+/* Sample Prompt */
+.sample-section {
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 22px;
+}
+
+.sample-section h3 {
+    color: #30236c;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.sample-box {
+    background: #f5f3ff;
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #635bff;
+}
+
+.sample-box p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.sample-box p:last-child {
+    margin-bottom: 0;
+}
+
+.sample-btn {
+    width: 100%;
+    margin-top: 13px;
+    background: #ede9fe;
+    color: #635bff;
+}
+
+.sample-btn:hover {
+    background: #ddd6fe;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .input-section,
+    .output-section {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    .input-section,
+    .output-section {
+        padding: 20px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .output-header h2 {
+        font-size: 18px;
+    }
+
+}
